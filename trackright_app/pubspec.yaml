@@ -1,0 +1,38 @@
+name: trackright_app
+description: TrackRight – premium Flutter app with push notifications and GPS tracking
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  go_router: ^14.2.7
+  flutter_riverpod: ^2.5.1
+  dio: ^5.6.0
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  url_launcher: ^6.3.0
+  google_fonts: ^6.2.1
+  flutter_animate: ^4.5.0
+
+  # Notifications / Maps / GPS (configure before running)
+  firebase_core: ^3.4.0
+  firebase_messaging: ^15.1.3
+  flutter_local_notifications: ^17.2.1
+  google_maps_flutter: ^2.9.0
+  geolocator: ^11.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
